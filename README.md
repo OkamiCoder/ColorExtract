@@ -5,7 +5,7 @@
 </p>
 
 **ColorExtract** is a lightweight, fast Python CLI tool designed to instantly convert colors between **HEX** and **RGB** formats right inside your terminal. Built specifically for web developers and designers who value speed and efficiency in a console environment.
-
+ 
 The core feature of this utility is its **interactive color visualization** powered by Truecolor (24-bit ANSI) sequences, which renders a preview block of the resulting color directly in the terminal window.
 
 --- 
