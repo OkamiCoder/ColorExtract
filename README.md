@@ -8,7 +8,7 @@
  
 The core feature of this utility is its **interactive color visualization** powered by Truecolor (24-bit ANSI) sequences, which renders a preview block of the resulting color directly in the terminal window.
  
---- 
+---  
 
 ## ✨ Features
 
